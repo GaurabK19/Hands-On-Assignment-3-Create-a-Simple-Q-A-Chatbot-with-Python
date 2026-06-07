@@ -1,0 +1,16 @@
+# requirements.txt
+
+# Web framework
+Django>=4.2,<5.0
+
+# Chatbot engine
+ChatterBot>=1.2.0
+chatterbot-corpus
+
+# NLP - pinned to 3.7.x for Python 3.9 compatibility
+spacy>=3.7.0,<3.8.0
+
+# Utilities
+tqdm>=4.0
+PyYAML>=5.0
+mathparse>=0.1.0
